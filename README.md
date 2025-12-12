@@ -125,19 +125,19 @@ mvn clean package
 java -jar target/eth-wallet-tracker-1.0.0.jar
 ```
 
-3. 项目启动后，访问 `http://localhost:8080` 即可使用API
+3. 项目启动后，访问 `http://localhost:8081` 即可使用API
 
 ## 使用Postman测试API
 
 1. 安装Postman
 2. 创建新的请求：
-   - 选择GET方法，输入URL: `http://localhost:8080/api/wallet/block-number`
+   - 选择GET方法，输入URL: `http://localhost:8081/api/wallet/block-number`
    - 点击Send按钮发送请求
 3. 测试获取余额接口：
-   - 选择GET方法，输入URL: `http://localhost:8080/api/wallet/balance/0x742d35Cc6634C0532925a3b8D91D0a74b4A3Bb31`
+   - 选择GET方法，输入URL: `http://localhost:8081/api/wallet/balance/0x742d35Cc6634C0532925a3b8D91D0a74b4A3Bb31`
    - 点击Send按钮发送请求
 4. 测试批量查询接口：
-   - 选择POST方法，输入URL: `http://localhost:8080/api/wallet/balances`
+   - 选择POST方法，输入URL: `http://localhost:8081/api/wallet/balances`
    - 在Body选项卡中选择raw和JSON格式，输入请求体
    - 点击Send按钮发送请求
 
