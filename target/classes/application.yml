@@ -1,13 +1,43 @@
+# 服务器配置
 server:
+  # 服务端口号
   port: 8081
+  # Servlet上下文路径
   servlet:
     context-path: /
 
+# Spring框架配置
 spring:
+  # 应用程序名称
   application:
     name: eth-wallet-tracker
+  # 定时任务配置
+  task:
+    scheduling:
+      # 定时任务线程池配置
+      pool:
+        # 线程池大小
+        size: 2
 
+# 日志配置
 logging:
+  # 日志级别配置
   level:
+    # 本项目包的日志级别
     com.yitai: DEBUG
+    # web3j库的日志级别
     org.web3j: INFO
+
+# 钱包监控配置
+wallet:
+  # 监控相关配置
+  monitor:
+    # 监控间隔(毫秒)，默认1分钟检查一次新区块，避免API限制
+    # 建议根据使用的API服务商的限制适当调整此值：
+    # - 免费账户建议设置为60000(1分钟)或更高
+    # - 付费账户可根据需求适当降低
+    interval: 60000
+  # 大额交易相关配置
+  large-transaction:
+    # 大额交易阈值(ETH)，超过此金额的交易被视为大额交易
+    threshold: 10.0
